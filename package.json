@@ -1,0 +1,62 @@
+{
+  "name": "@ozymandiasthegreat/use-fetch",
+  "version": "0.0.1",
+  "description": "react-native hook that integrates MMKV and supafetch for optional persistent caching, dynamic rate limiting, and automatic retries with exponential backoff.",
+  "author": {
+    "name": "Tomas Ravinskas",
+    "email": "tomas@tomasrav.me",
+    "url": "https://tomasrav.me/"
+  },
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OzymandiasTheGreat/use-fetch",
+  "repository": "https://github.com/OzymandiasTheGreat/use-fetch",
+  "bugs": "https://github.com/OzymandiasTheGreat/use-fetch/issues",
+  "main": "lib/index",
+  "module": "lib/index",
+  "types": "lib/index.d.ts",
+  "react-native": "src/index",
+  "source": "src/index",
+  "scripts": {
+    "build": "tsc",
+    "test": "watchman watch-del . && jest",
+    "lint": "prettier --check src",
+    "validate": "npm run lint && npm run test",
+    "prepare": "husky",
+    "precommit": "npm run validate",
+    "prepublishOnly": "npm run validate && npm run build"
+  },
+  "funding": [
+    {
+      "type": "github",
+      "url": "https://github.com/sponsors/OzymandiasTheGreat"
+    }
+  ],
+  "keywords": [
+    "react-native",
+    "react-native-web"
+  ],
+  "files": [
+    "lib",
+    "src",
+    "!**/__tests__",
+    "NOTICE"
+  ],
+  "devDependencies": {
+    "@babel/preset-env": "^7.29.5",
+    "@babel/preset-react": "^7.28.5",
+    "@babel/preset-typescript": "^7.28.5",
+    "@react-native/babel-preset": "^0.85.3",
+    "@react-native/jest-preset": "^0.85.3",
+    "@testing-library/react-native": "^13.3.3",
+    "@types/jest": "^29.5.14",
+    "@types/react": "^19.2.14",
+    "husky": "^9.1.7",
+    "jest": "^29.7.0",
+    "prettier": "^3.8.3",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "@ozymandiasthegreat/supafetch": "^0.1.1",
+    "react-native-mmkv": "^4.3.1"
+  }
+}
