@@ -1,6 +1,6 @@
 {
   "name": "@ozymandiasthegreat/use-fetch",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "react-native hook that integrates MMKV and supafetch for optional persistent caching, dynamic rate limiting, and automatic retries with exponential backoff.",
   "author": {
     "name": "Tomas Ravinskas",
